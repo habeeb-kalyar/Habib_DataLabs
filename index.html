@@ -336,6 +336,7 @@
           <span class="chip">Zoho CRM</span>
           <span class="chip">FastAPI</span>
           <span class="chip">AI classification</span>
+          <span class="chip">Django + Stripe shops</span>
           <span class="chip">VPS deployment</span>
         </div>
       </div>
@@ -435,7 +436,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Selected work</p>
-        <h2>A real system, end to end</h2>
+        <h2>Real systems, end to end</h2>
         <p>Client details are kept private — here's the shape of the work without the names.</p>
       </div>
 
@@ -458,6 +459,50 @@
           <div class="flow-step"><span class="num">03</span><span class="desc">Validate &amp; dedup<small>phone / email, cross-source</small></span></div>
           <div class="flow-step"><span class="num">04</span><span class="desc">Sync to CRM<small>custom modules, status</small></span></div>
           <div class="flow-step"><span class="num">05</span><span class="desc">Surface &amp; monitor<small>dashboard + alerts</small></span></div>
+        </div>
+      </div>
+
+      <div class="feature reveal" style="margin-top: 18px;">
+        <div>
+          <p class="tag">Case study · E-commerce · UK</p>
+          <h3>Compliant online shop for a number plate business</h3>
+          <p>For a UK number plate reseller, I built a complete online shop in one week: customers design their plates with a live preview, pay by card, Apple Pay or Google Pay, and upload their ID and V5C from their phone. The owner checks every order as UK law (DVLA RNPS) requires, and approved orders go straight to the plate maker.</p>
+          <ul>
+            <li>Live plate builder: Normal, 3D Gel and 4D, legal font and spacing</li>
+            <li>Stripe Checkout with signed, tamper-proof payment confirmation</li>
+            <li>Encrypted document uploads, deleted automatically after dispatch</li>
+            <li>Owner review screen, fraud flags and 3-year sales records</li>
+            <li>Owner edits prices, pages and all 16 emails, with no developer needed</li>
+            <li>Admin 2-factor login, strict security headers, 300+ automated tests</li>
+          </ul>
+        </div>
+        <div class="arch">
+          <div class="flow-step"><span class="num">01</span><span class="desc">Design the plates<small>live preview + server-side price</small></span></div>
+          <div class="flow-step"><span class="num">02</span><span class="desc">Pay securely<small>Stripe · card, Apple Pay, Google Pay</small></span></div>
+          <div class="flow-step"><span class="num">03</span><span class="desc">Upload ID + V5C<small>encrypted, auto-deleted</small></span></div>
+          <div class="flow-step"><span class="num">04</span><span class="desc">Owner approves<small>legal record + fraud checks</small></span></div>
+          <div class="flow-step"><span class="num">05</span><span class="desc">Order to the plate maker<small>automatic email, retries</small></span></div>
+        </div>
+      </div>
+
+      <div class="gallery reveal" style="margin-top: 18px;">
+        <div class="shot">
+          <div class="frame">
+            <img src="images/shop-plate-builder.jpg" alt="Number plate builder with live preview and prices" onclick="openLightbox(this)" loading="lazy" />
+          </div>
+          <p>Plate builder — live preview &amp; price</p>
+        </div>
+        <div class="shot">
+          <div class="frame">
+            <img src="images/shop-owner-review.jpg" alt="Owner review screen with sample documents and approval checklist" onclick="openLightbox(this)" loading="lazy" />
+          </div>
+          <p>Owner review — documents &amp; approval</p>
+        </div>
+        <div class="shot">
+          <div class="frame">
+            <img src="images/shop-email-templates.jpg" alt="Editable customer email templates in the admin" onclick="openLightbox(this)" loading="lazy" />
+          </div>
+          <p>16 editable emails — no developer needed</p>
         </div>
       </div>
 
@@ -566,9 +611,9 @@
       <div class="stack reveal">
         <div class="stack-row"><span class="group">Language</span><span class="items">Python 3.11+, type-hinted, tested</span></div>
         <div class="stack-row"><span class="group">Scraping</span><span class="items">Playwright, httpx + selectolax, BeautifulSoup, Scrapy</span></div>
-        <div class="stack-row"><span class="group">Backend</span><span class="items">FastAPI, Flask, SQLite, REST APIs</span></div>
+        <div class="stack-row"><span class="group">Backend</span><span class="items">Django, FastAPI, Flask, PostgreSQL, SQLite, REST APIs</span></div>
         <div class="stack-row"><span class="group">Data</span><span class="items">pandas, ETL, dedup &amp; normalization</span></div>
-        <div class="stack-row"><span class="group">Integrations</span><span class="items">Zoho CRM, VoIP / SMS APIs, Gmail</span></div>
+        <div class="stack-row"><span class="group">Integrations</span><span class="items">Zoho CRM, Stripe payments, VoIP / SMS APIs, Gmail</span></div>
         <div class="stack-row"><span class="group">AI</span><span class="items">Anthropic, OpenAI, offline heuristics</span></div>
         <div class="stack-row"><span class="group">Infra</span><span class="items">Linux VPS, Docker, systemd, nginx, cron</span></div>
         <div class="stack-row"><span class="group">Workflow</span><span class="items">Git, GitHub, documented handovers</span></div>
