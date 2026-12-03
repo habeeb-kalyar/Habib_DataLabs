@@ -1,28 +1,72 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta name="google-site-verification" content="5hwqQQRYPiqO0hnK1zC5IdQ-qwThaO8woJOsXSZB7pU" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Habib Data Labs — Data Automation &amp; Lead-Generation Systems</title>
+  <title>Python Web Scraping &amp; Lead Automation | Habib Data Labs</title>
 
-  <meta name="description" content="I build production scrapers, lead-generation pipelines, and CRM automation in Python — clean structured data routed straight into your systems, running unattended on your server." />
+  <meta name="description" content="Freelance Python developer for web scraping, lead-generation pipelines and Zoho CRM automation. Clean, deduplicated data delivered to your CRM on autopilot." />
+  <meta name="author" content="Muhammad Habeeb" />
   <meta name="theme-color" content="#0e1320" />
   <link rel="canonical" href="https://habeeb-kalyar.github.io/Habib_DataLabs/" />
 
   <!-- Social sharing -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Habib Data Labs" />
+  <meta property="og:url" content="https://habeeb-kalyar.github.io/Habib_DataLabs/" />
   <meta property="og:title" content="Habib Data Labs — Data Automation &amp; Lead-Generation Systems" />
   <meta property="og:description" content="Production scrapers, lead pipelines, and CRM automation in Python — clean data routed into your systems, running unattended." />
-  <meta property="og:image" content="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/profile.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="https://habeeb-kalyar.github.io/Habib_DataLabs/images/profile.jpg" />
+  <meta property="og:image:alt" content="Muhammad Habeeb, Habib Data Labs" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Habib Data Labs — Data Automation &amp; Lead-Generation Systems" />
   <meta name="twitter:description" content="Production scrapers, lead pipelines, and CRM automation in Python." />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/profile.jpg" />
+  <meta name="twitter:image" content="https://habeeb-kalyar.github.io/Habib_DataLabs/images/profile.jpg" />
 
-  <!-- Inline SVG favicon: a data node on a flow line -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1320'/%3E%3Cpath d='M5 16h22' stroke='%233c5cff' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%2316d5e3'/%3E%3C/svg%3E" />
+  <!-- Favicons (real files so Google Search can crawl them) -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://habeeb-kalyar.github.io/Habib_DataLabs/#person",
+        "name": "Muhammad Habeeb",
+        "jobTitle": "Data Automation & Lead-Generation Engineer",
+        "url": "https://habeeb-kalyar.github.io/Habib_DataLabs/",
+        "image": "https://habeeb-kalyar.github.io/Habib_DataLabs/images/profile.jpg",
+        "email": "mailto:habeebkalyar@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lodhran", "addressRegion": "Punjab", "addressCountry": "PK" },
+        "knowsAbout": ["Web scraping", "Python", "Playwright", "Lead generation", "Zoho CRM", "FastAPI", "Django", "Data automation"],
+        "sameAs": [
+          "https://www.linkedin.com/in/muhammad-habeeb-985497238/",
+          "https://www.freelancer.com/u/HabibDataLabs",
+          "https://www.facebook.com/profile.php?id=61564322477648",
+          "https://github.com/habeeb-kalyar"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://habeeb-kalyar.github.io/Habib_DataLabs/#business",
+        "name": "Habib Data Labs",
+        "url": "https://habeeb-kalyar.github.io/Habib_DataLabs/",
+        "logo": "https://habeeb-kalyar.github.io/Habib_DataLabs/apple-touch-icon.png",
+        "image": "https://habeeb-kalyar.github.io/Habib_DataLabs/images/shop-plate-builder.jpg",
+        "description": "Python web scraping, lead-generation pipelines, Zoho CRM automation and e-commerce builds for businesses worldwide.",
+        "founder": { "@id": "https://habeeb-kalyar.github.io/Habib_DataLabs/#person" },
+        "areaServed": "Worldwide",
+        "address": { "@type": "PostalAddress", "addressLocality": "Lodhran", "addressRegion": "Punjab", "addressCountry": "PK" },
+        "sameAs": ["https://www.freelancer.com/u/HabibDataLabs", "https://www.facebook.com/profile.php?id=61564322477648"]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -233,7 +277,7 @@
     .about-grid { display: grid; grid-template-columns: 1fr 240px; gap: 44px; align-items: center; }
     .about-grid p { color: var(--ink-soft); font-size: 1.05rem; }
     .about-grid p strong { color: var(--ink); }
-    .about-photo img { width: 100%; max-width: 240px; border-radius: 16px; box-shadow: 0 22px 44px -22px rgba(17,20,27,.4); border: 4px solid var(--surface); }
+    .about-photo img { width: 100%; height: auto; max-width: 240px; border-radius: 16px; box-shadow: 0 22px 44px -22px rgba(17,20,27,.4); border: 4px solid var(--surface); }
 
     /* ---------- Contact ---------- */
     #contact { background: var(--panel); color: #cfd6e6; border-radius: 0; }
@@ -322,7 +366,7 @@
       <div>
         <p class="eyebrow">Data Automation &amp; Lead-Generation Engineer</p>
         <h1>I build systems that <span class="accent">find, clean, and route</span> your data — on autopilot.</h1>
-        <p class="lede">Production-grade scrapers, lead pipelines, and CRM automation in Python. From a site that fights back to a clean record in your CRM — built to run unattended on your server.</p>
+        <p class="lede">Production-grade Python web scraping, lead-generation pipelines, and Zoho CRM automation. From a site that fights back to a clean record in your CRM — built to run unattended on your server.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://wa.me/923060070762" target="_blank" rel="noopener">
             Start a project
@@ -488,19 +532,19 @@
       <div class="gallery reveal" style="margin-top: 18px;">
         <div class="shot">
           <div class="frame">
-            <img src="images/shop-plate-builder.jpg" alt="Number plate builder with live preview and prices" onclick="openLightbox(this)" loading="lazy" />
+            <img src="images/shop-plate-builder.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Number plate builder with live preview and prices" onclick="openLightbox(this)" />
           </div>
           <p>Plate builder — live preview &amp; price</p>
         </div>
         <div class="shot">
           <div class="frame">
-            <img src="images/shop-owner-review.jpg" alt="Owner review screen with sample documents and approval checklist" onclick="openLightbox(this)" loading="lazy" />
+            <img src="images/shop-owner-review.jpg" width="1600" height="1017" loading="lazy" decoding="async" alt="Owner review screen with sample documents and approval checklist" onclick="openLightbox(this)" />
           </div>
           <p>Owner review — documents &amp; approval</p>
         </div>
         <div class="shot">
           <div class="frame">
-            <img src="images/shop-email-templates.jpg" alt="Editable customer email templates in the admin" onclick="openLightbox(this)" loading="lazy" />
+            <img src="images/shop-email-templates.jpg" width="1600" height="1006" loading="lazy" decoding="async" alt="Editable customer email templates in the admin" onclick="openLightbox(this)" />
           </div>
           <p>16 editable emails — no developer needed</p>
         </div>
@@ -521,79 +565,30 @@
     </div>
   </section>
 
-  <!-- ===== Dashboards (screenshot placeholders) ===== -->
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">In production</p>
-        <h2>Dashboards I ship</h2>
-        <p>Self-hosted monitoring for every pipeline — run status, counts, and what synced where, at a glance.</p>
-      </div>
-      <div class="gallery reveal">
-        <!-- Drop images/dashboard-pipeline.png into the repo to fill this slot. Use masked/demo data only. -->
-        <div class="shot">
-          <div class="frame">
-            <img src="images/dashboard-pipeline.png" alt="Lead pipeline dashboard with run status and sync counts" onclick="openLightbox(this)" onerror="this.style.display='none'" />
-            <div class="ph-label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg>
-              <span class="t">Add screenshot</span>
-              <span class="f">images/dashboard-pipeline.png</span>
-            </div>
-          </div>
-          <p>Lead pipeline — run status &amp; sync counts</p>
-        </div>
-
-        <div class="shot">
-          <div class="frame">
-            <img src="images/dashboard-leads.png" alt="Leads overview dashboard" onclick="openLightbox(this)" onerror="this.style.display='none'" />
-            <div class="ph-label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3"/></svg>
-              <span class="t">Add screenshot</span>
-              <span class="f">images/dashboard-leads.png</span>
-            </div>
-          </div>
-          <p>Leads overview — daily totals &amp; trends</p>
-        </div>
-
-        <div class="shot">
-          <div class="frame">
-            <img src="images/dashboard-monitor.png" alt="Opportunity monitoring dashboard" onclick="openLightbox(this)" onerror="this.style.display='none'" />
-            <div class="ph-label">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg>
-              <span class="t">Add screenshot</span>
-              <span class="f">images/dashboard-monitor.png</span>
-            </div>
-          </div>
-          <p>Opportunity monitor — missed-lead signals</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===== Data samples ===== -->
   <section class="block">
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">Sample deliveries</p>
         <h2>Recent data work</h2>
-        <p>A few snapshots from past projects — tap to enlarge.</p>
+        <p>A few snapshots from past lead-list and data-extraction projects — tap to enlarge.</p>
       </div>
       <div class="gallery reveal">
         <div class="shot">
           <div class="frame">
-            <img src="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/Acounts_USA_Emails.png" alt="USA accountants email dataset delivery" onclick="openLightbox(this)" />
+            <img src="images/Acounts_USA_Emails.png" width="1044" height="677" loading="lazy" decoding="async" alt="USA accountants email dataset delivery" onclick="openLightbox(this)" />
           </div>
           <p>USA accountants — verified email dataset</p>
         </div>
         <div class="shot">
           <div class="frame">
-            <img src="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/Email_List_Building.png" alt="B2B email list building sample" onclick="openLightbox(this)" />
+            <img src="images/Email_List_Building.png" width="1201" height="630" loading="lazy" decoding="async" alt="B2B email list building sample" onclick="openLightbox(this)" />
           </div>
           <p>B2B campaign email-list build</p>
         </div>
         <div class="shot">
           <div class="frame">
-            <img src="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/acountant_emails_2.png" alt="Verified accountant emails project sample" onclick="openLightbox(this)" />
+            <img src="images/acountant_emails_2.png" width="1566" height="630" loading="lazy" decoding="async" alt="Verified accountant emails project sample" onclick="openLightbox(this)" />
           </div>
           <p>Verified accountant contacts project</p>
         </div>
@@ -631,7 +626,7 @@
           <p>I work end to end — scoping, building, deploying, and handing over documented systems that keep running after the project ends. I care about reliability, clean data, and respecting the rules around how data is collected and used.</p>
         </div>
         <div class="about-photo">
-          <img src="https://raw.githubusercontent.com/habeeb-kalyar/Habib_DataLabs/main/images/profile.jpg" alt="Muhammad Habeeb" />
+          <img src="images/profile.jpg" width="346" height="300" loading="lazy" decoding="async" alt="Muhammad Habeeb, freelance Python automation engineer" />
         </div>
       </div>
     </div>
