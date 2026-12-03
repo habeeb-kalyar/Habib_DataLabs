@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="5hwqQQRYPiqO0hnK1zC5IdQ-qwThaO8woJOsXSZB7pU" />
   <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="5hwqQQRYPiqO0hnK1zC5IdQ-qwThaO8woJOsXSZB7pU" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Python Web Scraping &amp; Lead Automation | Habib Data Labs</title>
 
@@ -43,7 +43,7 @@
         "image": "https://habeeb-kalyar.github.io/Habib_DataLabs/images/profile.jpg",
         "email": "mailto:habeebkalyar@gmail.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Lodhran", "addressRegion": "Punjab", "addressCountry": "PK" },
-        "knowsAbout": ["Web scraping", "Python", "Playwright", "Lead generation", "Zoho CRM", "FastAPI", "Django", "Data automation"],
+        "knowsAbout": ["Web scraping", "Python", "Playwright", "Lead generation", "Zoho CRM", "FastAPI", "Django", "Data automation", "Node.js", "Socket.IO", "Real-time web applications", "QuickBooks Online API"],
         "sameAs": [
           "https://www.linkedin.com/in/muhammad-habeeb-985497238/",
           "https://www.freelancer.com/u/HabibDataLabs",
@@ -58,7 +58,7 @@
         "url": "https://habeeb-kalyar.github.io/Habib_DataLabs/",
         "logo": "https://habeeb-kalyar.github.io/Habib_DataLabs/apple-touch-icon.png",
         "image": "https://habeeb-kalyar.github.io/Habib_DataLabs/images/shop-plate-builder.jpg",
-        "description": "Python web scraping, lead-generation pipelines, Zoho CRM automation and e-commerce builds for businesses worldwide.",
+        "description": "Python web scraping, lead-generation pipelines, Zoho CRM and QuickBooks automation, real-time web apps and e-commerce builds for businesses worldwide.",
         "founder": { "@id": "https://habeeb-kalyar.github.io/Habib_DataLabs/#person" },
         "areaServed": "Worldwide",
         "address": { "@type": "PostalAddress", "addressLocality": "Lodhran", "addressRegion": "Punjab", "addressCountry": "PK" },
@@ -279,8 +279,38 @@
     .about-grid p strong { color: var(--ink); }
     .about-photo img { width: 100%; height: auto; max-width: 240px; border-radius: 16px; box-shadow: 0 22px 44px -22px rgba(17,20,27,.4); border: 4px solid var(--surface); }
 
+    /* ---------- Stats strip ---------- */
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
+    .stat { padding: 24px 26px; }
+    .stat + .stat { border-left: 1px solid var(--line); }
+    .stat .n { font-family: var(--display); font-weight: 700; font-size: clamp(1.6rem, 3.4vw, 2.2rem); letter-spacing: -.02em; color: var(--ink); line-height: 1; }
+    .stat .n em { font-style: normal; color: var(--brand); }
+    .stat .l { margin-top: 8px; font-size: .86rem; color: var(--ink-soft); line-height: 1.4; }
+
+    /* ---------- Availability badge ---------- */
+    .avail { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 500; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); padding: 6px 12px 6px 10px; border-radius: 50px; margin-bottom: 22px; }
+    .avail i { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.18); }
+
+    /* ---------- More work grid ---------- */
+    .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+    .work-grid .card { display: flex; flex-direction: column; }
+    .work-grid .card .tag { font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); margin: 0 0 10px; }
+    .work-grid .card .metric { display: flex; align-items: baseline; gap: 10px; margin: auto 0 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+    .work-grid .card .metric b { font-family: var(--display); font-size: 1.35rem; color: var(--brand); }
+    .work-grid .card .metric span { font-size: .84rem; color: var(--ink-soft); }
+    .work-grid .card .tools { margin: 0; }
+
+    /* ---------- Process ---------- */
+    .process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+    .step { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .step::before { counter-increment: step; content: "0" counter(step); font-family: var(--mono); font-size: .78rem; color: var(--signal); display: block; margin-bottom: 14px; }
+    .step h3 { font-size: 1.05rem; margin: 0 0 8px; }
+    .step p { margin: 0; font-size: .92rem; color: var(--ink-soft); }
+
     /* ---------- Contact ---------- */
-    #contact { background: var(--panel); color: #cfd6e6; border-radius: 0; }
+    #contact { background: var(--panel); color: #cfd6e6; border-radius: 0; padding-top: 84px; }
+    .contact-card h3 { display: flex; align-items: center; gap: 9px; }
+    .contact-card h3 svg { width: 17px; height: 17px; color: var(--signal); flex: none; }
     #contact .section-head h2 { color: #fff; }
     #contact .section-head p { color: #9aa3bb; }
     .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 36px; }
@@ -335,9 +365,17 @@
       .about-grid { grid-template-columns: 1fr; text-align: center; }
       .about-photo { display: flex; justify-content: center; }
       .work-mini { grid-template-columns: 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stat:nth-child(3) { border-left: 0; }
+      .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .process { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 520px) {
       .block { padding: 60px 0; }
+      #contact { padding-top: 60px; }
+      .process { grid-template-columns: 1fr; }
+      .stat { padding: 18px; }
       .gallery { grid-template-columns: 1fr; }
       .pipe .signal-dot { display: none; }
     }
@@ -353,6 +391,7 @@
       <nav class="topnav">
         <a href="#services">Services</a>
         <a href="#work">Work</a>
+        <a href="#process">Process</a>
         <a href="#stack">Stack</a>
         <a href="#contact">Contact</a>
         <a class="cta-sm" href="https://wa.me/923060070762" target="_blank" rel="noopener">Start a project</a>
@@ -364,6 +403,7 @@
   <header id="top" class="hero">
     <div class="wrap hero-grid">
       <div>
+        <span class="avail"><i></i> Available for new projects</span>
         <p class="eyebrow">Data Automation &amp; Lead-Generation Engineer</p>
         <h1>I build systems that <span class="accent">find, clean, and route</span> your data — on autopilot.</h1>
         <p class="lede">Production-grade Python web scraping, lead-generation pipelines, and Zoho CRM automation. From a site that fights back to a clean record in your CRM — built to run unattended on your server.</p>
@@ -416,6 +456,14 @@
           <div class="prow"><span class="k">routed to CRM</span><span class="v ok">✓ synced</span></div>
           <div class="prow"><span class="k">schedule</span><span class="v">daily · unattended</span></div>
         </div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top: 56px;">
+      <div class="stats reveal">
+        <div class="stat"><div class="n">557k<em>+</em></div><div class="l">profiles extracted in one large-scale scraping project</div></div>
+        <div class="stat"><div class="n">1 <em>week</em></div><div class="l">from brief to a live, compliant online shop</div></div>
+        <div class="stat"><div class="n">300<em>+</em></div><div class="l">automated tests guarding a single client system</div></div>
+        <div class="stat"><div class="n">4</div><div class="l">countries served: Canada, UK, Switzerland, USA</div></div>
       </div>
     </div>
   </header>
@@ -550,17 +598,64 @@
         </div>
       </div>
 
-      <div class="work-mini">
+      <div class="work-grid">
         <div class="card reveal">
+          <p class="tag">Sports tech · Switzerland</p>
+          <h3>Live timing &amp; results for equestrian competitions</h3>
+          <p>A real-time results website fed straight from the timing hardware at the arena: live clock, rankings and start lists pushed to spectators' phones in milliseconds, with multi-round, jump-off and dressage scoring.</p>
+          <div class="metric"><b>Real-time</b><span>Node.js · Socket.IO · MySQL · C++ uploader</span></div>
+          <p class="tools">Live events · multilingual DE / FR / IT / EN</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Lead generation · UK</p>
+          <h3>Trades lead finder with website audit &amp; scoring</h3>
+          <p>Finds local trade businesses, renders each one's website and runs a 33-point audit, then scores every lead 0–100 so the sales team calls the best prospects first, all from a simple dashboard.</p>
+          <div class="metric"><b>33-point</b><span>audit per lead, 0–100 score</span></div>
+          <p class="tools">Playwright · Python · dashboard</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Data extraction · Large scale</p>
+          <h3>Professional directory extraction</h3>
+          <p>A resumable, multi-phase crawler run on a cloud server that collected more than half a million professional profiles into clean, deduplicated CSVs, built to survive network drops on multi-hour runs.</p>
+          <div class="metric"><b>557k+</b><span>profiles, structured &amp; deduped</span></div>
+          <p class="tools">Python · async HTTP · VPS · CSV / SQLite</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Finance automation · Canada</p>
+          <h3>Accounts-receivable follow-up engine</h3>
+          <p>Reads unpaid invoices from QuickBooks Online, builds a colour-coded aging report and sends polite SMS + email reminders on a schedule, escalating to staff only when a customer stops responding.</p>
+          <div class="metric"><b>Day 7 → 15</b><span>automatic reminder &amp; escalation ladder</span></div>
+          <p class="tools">QuickBooks API · OAuth2 · SMS API · Excel</p>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Local data</p>
           <h3>Google Maps &amp; Yelp data collection</h3>
-          <p>Tools that pull business contact details, reviews, and locations at scale — used by clients to sharpen local marketing and target the right segments.</p>
+          <p>Tools that pull business contact details, reviews, and locations at scale, used by clients to sharpen local marketing and target the right segments.</p>
           <p class="tools">Playwright · Python · structured exports</p>
         </div>
         <div class="card reveal">
+          <p class="tag">B2B data</p>
           <h3>B2B email verification &amp; lead lists</h3>
           <p>Verified contact data for outreach campaigns, sourced and validated so the list is usable on day one instead of half-bouncing.</p>
           <p class="tools">LinkedIn Sales Navigator · Apollo · verification</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section id="process" class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How I work</p>
+        <h2>From first message to a system that runs itself</h2>
+        <p>A simple, transparent process: you always know what's being built, what it costs, and when it ships.</p>
+      </div>
+      <div class="process reveal">
+        <div class="step"><h3>Scope</h3><p>A short call or chat to pin down the data, the sources, and where it needs to end up. You get a clear written plan and a fixed quote.</p></div>
+        <div class="step"><h3>Sample</h3><p>Before the full build, I deliver a real sample, so you can check the data quality and format first.</p></div>
+        <div class="step"><h3>Build &amp; test</h3><p>Production code with logging, retries and automated tests. Progress updates as each piece works end to end.</p></div>
+        <div class="step"><h3>Deploy &amp; hand over</h3><p>Running on your server or account, scheduled and documented, with support after launch so it keeps working.</p></div>
       </div>
     </div>
   </section>
@@ -622,7 +717,7 @@
       <div class="about-grid reveal">
         <div>
           <p class="eyebrow">About</p>
-          <p>I'm <strong>Muhammad Habeeb</strong> — a solo automation engineer who builds the systems most businesses wish they had: scrapers that don't break, lead pipelines that stay clean, and CRM automation that runs without anyone babysitting it.</p>
+          <p>I'm <strong>Muhammad Habib</strong> — a solo automation engineer who builds the systems most businesses wish they had: scrapers that don't break, lead pipelines that stay clean, and CRM automation that runs without anyone babysitting it.</p>
           <p>I work end to end — scoping, building, deploying, and handing over documented systems that keep running after the project ends. I care about reliability, clean data, and respecting the rules around how data is collected and used.</p>
         </div>
         <div class="about-photo">
@@ -643,30 +738,30 @@
 
       <div class="contact-grid reveal">
         <div class="contact-card">
-          <h3>💬 WhatsApp</h3>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg> WhatsApp</h3>
           <a href="https://wa.me/923060070762" target="_blank" rel="noopener">Chat on WhatsApp</a>
         </div>
         <div class="contact-card">
-          <h3>📧 Email</h3>
-          <a href="mailto:habeebkalyar@gmail.com">habeebkalyar@gmail.com</a>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</h3>
+          <a href="mailto:habeebkalyar@gmail.com">Send an email</a>
         </div>
         <div class="contact-card">
-          <h3>💼 LinkedIn</h3>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg> LinkedIn</h3>
           <a href="https://www.linkedin.com/in/muhammad-habeeb-985497238/" target="_blank" rel="noopener">View profile</a>
         </div>
         <div class="contact-card">
-          <h3>🌍 Freelancer</h3>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> Freelancer</h3>
           <a href="https://www.freelancer.com/u/HabibDataLabs" target="_blank" rel="noopener">Hire on Freelancer</a>
         </div>
         <div class="contact-card">
-          <h3>📘 Facebook</h3>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg> Facebook</h3>
           <a href="https://www.facebook.com/profile.php?id=61564322477648" target="_blank" rel="noopener">Visit page</a>
         </div>
       </div>
 
       <div class="form-cta reveal">
         <a href="https://forms.gle/hu1q8tv9jutbzA5S9" target="_blank" rel="noopener" class="google-form-button">
-          📝 Request custom business data — free sample
+          Request custom business data — free sample <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
     </div>
