@@ -43,7 +43,7 @@
         "image": "https://habeeb-kalyar.github.io/Habib_DataLabs/images/profile.jpg",
         "email": "mailto:habeebkalyar@gmail.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Lodhran", "addressRegion": "Punjab", "addressCountry": "PK" },
-        "knowsAbout": ["Web scraping", "Python", "Playwright", "Lead generation", "Zoho CRM", "FastAPI", "Django", "Data automation", "Node.js", "Socket.IO", "Real-time web applications", "QuickBooks Online API"],
+        "knowsAbout": ["Web scraping", "Python", "Playwright", "Lead generation", "Zoho CRM", "FastAPI", "Django", "Data automation", "Node.js", "Socket.IO", "Real-time web applications", "Property management software", "QuickBooks Online API"],
         "sameAs": [
           "https://www.linkedin.com/in/muhammad-habeeb-985497238/",
           "https://www.freelancer.com/u/HabibDataLabs",
@@ -251,8 +251,6 @@
     .arch .desc { font-size: .86rem; color: #e6ebf6; }
     .arch .desc small { display: block; color: #828ca6; font-family: var(--mono); font-size: .7rem; margin-top: 2px; }
 
-    .work-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
-    .work-mini .card h3 { font-size: 1.05rem; }
 
     /* ---------- Gallery ---------- */
     .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
@@ -291,14 +289,22 @@
     .avail { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 500; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); padding: 6px 12px 6px 10px; border-radius: 50px; margin-bottom: 22px; }
     .avail i { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.18); }
 
-    /* ---------- More work grid ---------- */
-    .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
-    .work-grid .card { display: flex; flex-direction: column; }
-    .work-grid .card .tag { font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); margin: 0 0 10px; }
-    .work-grid .card .metric { display: flex; align-items: baseline; gap: 10px; margin: auto 0 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
-    .work-grid .card .metric b { font-family: var(--display); font-size: 1.35rem; color: var(--brand); }
-    .work-grid .card .metric span { font-size: .84rem; color: var(--ink-soft); }
-    .work-grid .card .tools { margin: 0; }
+    /* ---------- Project groups ---------- */
+    .media img, .thumb img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+    .feature-media { grid-template-columns: 1fr 1fr; }
+    .media { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 22px 44px -26px rgba(17,20,27,.4); }
+    .group-head { margin: 64px 0 22px; }
+    .group-head h3 { font-size: 1.5rem; margin: 0 0 6px; }
+    .group-head p { margin: 0; color: var(--ink-soft); }
+    .apps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .more-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card h4 { font-family: var(--display); font-weight: 600; font-size: 1.12rem; line-height: 1.25; margin: 0 0 8px; }
+    .card .tag { font-size: .84rem; font-weight: 600; color: #0b7784; margin: 0 0 8px; }
+    .more-grid .card, .shot-card, .shot-card .body { display: flex; flex-direction: column; }
+    .more-grid .card .tools, .shot-card .tools { margin: auto 0 0; color: #646b7b; }
+    .shot-card { padding: 0; overflow: hidden; }
+    .shot-card .thumb { aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .shot-card .body { padding: 24px 26px; flex: 1; }
 
     /* ---------- Process ---------- */
     .process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
@@ -364,8 +370,8 @@
       .stack { grid-template-columns: 1fr; }
       .about-grid { grid-template-columns: 1fr; text-align: center; }
       .about-photo { display: flex; justify-content: center; }
-      .work-mini { grid-template-columns: 1fr; }
-      .work-grid { grid-template-columns: 1fr; }
+      .feature-media, .apps-grid { grid-template-columns: minmax(0, 1fr); }
+      .more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stats { grid-template-columns: 1fr 1fr; }
       .stat:nth-child(3) { border-left: 0; }
       .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -374,7 +380,8 @@
     @media (max-width: 520px) {
       .block { padding: 60px 0; }
       #contact { padding-top: 60px; }
-      .process { grid-template-columns: 1fr; }
+      .process, .more-grid { grid-template-columns: minmax(0, 1fr); }
+      .feature { padding: 24px; }
       .stat { padding: 18px; }
       .gallery { grid-template-columns: 1fr; }
       .pipe .signal-dot { display: none; }
@@ -406,7 +413,7 @@
         <span class="avail"><i></i> Available for new projects</span>
         <p class="eyebrow">Data Automation &amp; Lead-Generation Engineer</p>
         <h1>I build systems that <span class="accent">find, clean, and route</span> your data — on autopilot.</h1>
-        <p class="lede">Production-grade Python web scraping, lead-generation pipelines, and Zoho CRM automation. From a site that fights back to a clean record in your CRM — built to run unattended on your server.</p>
+        <p class="lede">Python web scraping, lead-generation pipelines and Zoho CRM automation, plus the web apps, live dashboards and online shops around them. Built to run unattended on your server.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://wa.me/923060070762" target="_blank" rel="noopener">
             Start a project
@@ -462,7 +469,7 @@
       <div class="stats reveal">
         <div class="stat"><div class="n">557k<em>+</em></div><div class="l">profiles extracted in one large-scale scraping project</div></div>
         <div class="stat"><div class="n">1 <em>week</em></div><div class="l">from brief to a live, compliant online shop</div></div>
-        <div class="stat"><div class="n">300<em>+</em></div><div class="l">automated tests guarding a single client system</div></div>
+        <div class="stat"><div class="n">1,600<em>+</em></div><div class="l">automated tests in a single product</div></div>
         <div class="stat"><div class="n">4</div><div class="l">countries served: Canada, UK, Switzerland, USA</div></div>
       </div>
     </div>
@@ -508,9 +515,9 @@
 
         <div class="card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3"/></svg></div>
-          <h3>Dashboards &amp; monitoring</h3>
-          <p>Lightweight, self-hosted dashboards so you can see what every pipeline is doing in real time — counts, recent runs, and what synced where.</p>
-          <p class="tools">FastAPI · Flask · vanilla JS · SQLite</p>
+          <h3>Web apps &amp; dashboards</h3>
+          <p>Online shops, internal tools and live dashboards your team can run without a developer, on your own server.</p>
+          <p class="tools">Django · FastAPI · Node.js · React</p>
         </div>
 
         <div class="card reveal">
@@ -529,29 +536,23 @@
       <div class="section-head reveal">
         <p class="eyebrow">Selected work</p>
         <h2>Real systems, end to end</h2>
-        <p>Client details are kept private — here's the shape of the work without the names.</p>
+        <p>19 projects for clients in Canada, the UK and Switzerland, plus products of my own. Client names stay private.</p>
       </div>
 
-      <div class="feature reveal">
+      <div class="feature feature-media reveal">
         <div>
-          <p class="tag">Case study · Real estate</p>
-          <h3>Lead &amp; communications automation platform</h3>
-          <p>For a Canadian real-estate and property-management firm, I built a multi-source lead engine that runs on its own every day: browser-based scrapers across several listing platforms, an AI layer that classifies each lead by intent, and an automated handoff into the CRM with phone validation and cross-source deduplication.</p>
+          <p class="tag">Own product · Property management</p>
+          <h3>Leasing and maintenance suite</h3>
+          <p>A product I'm building for property managers. Renters text a question and get a first reply in seconds, then book a showing. Repairs are triaged, sent to a vendor and tracked until done. People keep every decision that matters.</p>
           <ul>
-            <li>Browser scrapers with anti-bot handling across multiple sources</li>
-            <li>AI + rule-based classification to qualify every lead</li>
-            <li>Clean CRM sync with strict dedup and validation</li>
-            <li>Call/SMS analysis that surfaces missed opportunities</li>
-            <li>Compliance-aware, read-only enrichment — no surprise outbound</li>
+            <li>Text and email inbox with consent and opt-out checks on every message</li>
+            <li>Showings booked by text, straight into the team calendar</li>
+            <li>Work orders, vendor quotes and owner approval limits</li>
+            <li>Separate, isolated data for every company</li>
+            <li>1,600+ automated tests</li>
           </ul>
         </div>
-        <div class="arch">
-          <div class="flow-step"><span class="num">01</span><span class="desc">Scrape sources<small>multi-profile, anti-bot</small></span></div>
-          <div class="flow-step"><span class="num">02</span><span class="desc">Classify by intent<small>AI + deterministic rules</small></span></div>
-          <div class="flow-step"><span class="num">03</span><span class="desc">Validate &amp; dedup<small>phone / email, cross-source</small></span></div>
-          <div class="flow-step"><span class="num">04</span><span class="desc">Sync to CRM<small>custom modules, status</small></span></div>
-          <div class="flow-step"><span class="num">05</span><span class="desc">Surface &amp; monitor<small>dashboard + alerts</small></span></div>
-        </div>
+        <div class="media"><img src="images/pm-suite-home.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Property management suite home screen with weekly numbers, demo data" onclick="openLightbox(this)" /></div>
       </div>
 
       <div class="feature reveal" style="margin-top: 18px;">
@@ -598,48 +599,140 @@
         </div>
       </div>
 
-      <div class="work-grid">
-        <div class="card reveal">
-          <p class="tag">Sports tech · Switzerland</p>
-          <h3>Live timing &amp; results for equestrian competitions</h3>
-          <p>A real-time results website fed straight from the timing hardware at the arena: live clock, rankings and start lists pushed to spectators' phones in milliseconds, with multi-round, jump-off and dressage scoring.</p>
-          <div class="metric"><b>Real-time</b><span>Node.js · Socket.IO · MySQL · C++ uploader</span></div>
-          <p class="tools">Live events · multilingual DE / FR / IT / EN</p>
+      <div class="feature reveal" style="margin-top: 18px;">
+        <div>
+          <p class="tag">Case study · Real estate</p>
+          <h3>Lead &amp; communications automation platform</h3>
+          <p>For a Canadian real-estate and property-management firm, I built a multi-source lead engine that runs on its own every day: browser-based scrapers across several listing platforms, an AI layer that classifies each lead by intent, and an automated handoff into the CRM with phone validation and cross-source deduplication.</p>
+          <ul>
+            <li>Browser scrapers with anti-bot handling across multiple sources</li>
+            <li>AI + rule-based classification to qualify every lead</li>
+            <li>Clean CRM sync with strict dedup and validation</li>
+            <li>Call/SMS analysis that surfaces missed opportunities</li>
+            <li>Compliance-aware, read-only enrichment — no surprise outbound</li>
+          </ul>
         </div>
-        <div class="card reveal">
-          <p class="tag">Lead generation · UK</p>
-          <h3>Trades lead finder with website audit &amp; scoring</h3>
-          <p>Finds local trade businesses, renders each one's website and runs a 33-point audit, then scores every lead 0–100 so the sales team calls the best prospects first, all from a simple dashboard.</p>
-          <div class="metric"><b>33-point</b><span>audit per lead, 0–100 score</span></div>
-          <p class="tools">Playwright · Python · dashboard</p>
-        </div>
-        <div class="card reveal">
-          <p class="tag">Data extraction · Large scale</p>
-          <h3>Professional directory extraction</h3>
-          <p>A resumable, multi-phase crawler run on a cloud server that collected more than half a million professional profiles into clean, deduplicated CSVs, built to survive network drops on multi-hour runs.</p>
-          <div class="metric"><b>557k+</b><span>profiles, structured &amp; deduped</span></div>
-          <p class="tools">Python · async HTTP · VPS · CSV / SQLite</p>
-        </div>
-        <div class="card reveal">
-          <p class="tag">Finance automation · Canada</p>
-          <h3>Accounts-receivable follow-up engine</h3>
-          <p>Reads unpaid invoices from QuickBooks Online, builds a colour-coded aging report and sends polite SMS + email reminders on a schedule, escalating to staff only when a customer stops responding.</p>
-          <div class="metric"><b>Day 7 → 15</b><span>automatic reminder &amp; escalation ladder</span></div>
-          <p class="tools">QuickBooks API · OAuth2 · SMS API · Excel</p>
-        </div>
-        <div class="card reveal">
-          <p class="tag">Local data</p>
-          <h3>Google Maps &amp; Yelp data collection</h3>
-          <p>Tools that pull business contact details, reviews, and locations at scale, used by clients to sharpen local marketing and target the right segments.</p>
-          <p class="tools">Playwright · Python · structured exports</p>
-        </div>
-        <div class="card reveal">
-          <p class="tag">B2B data</p>
-          <h3>B2B email verification &amp; lead lists</h3>
-          <p>Verified contact data for outreach campaigns, sourced and validated so the list is usable on day one instead of half-bouncing.</p>
-          <p class="tools">LinkedIn Sales Navigator · Apollo · verification</p>
+        <div class="arch">
+          <div class="flow-step"><span class="num">01</span><span class="desc">Scrape sources<small>multi-profile, anti-bot</small></span></div>
+          <div class="flow-step"><span class="num">02</span><span class="desc">Classify by intent<small>AI + deterministic rules</small></span></div>
+          <div class="flow-step"><span class="num">03</span><span class="desc">Validate &amp; dedup<small>phone / email, cross-source</small></span></div>
+          <div class="flow-step"><span class="num">04</span><span class="desc">Sync to CRM<small>custom modules, status</small></span></div>
+          <div class="flow-step"><span class="num">05</span><span class="desc">Surface &amp; monitor<small>dashboard + alerts</small></span></div>
         </div>
       </div>
+
+      <div class="group-head reveal"><h3>Web apps and platforms</h3><p>Screenshots use demo data.</p></div>
+      <div class="apps-grid">
+        <article class="card shot-card reveal">
+          <div class="thumb"><img src="images/keyhold-dashboard.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Keyhold dashboard with occupancy and overdue rent, demo data" onclick="openLightbox(this)" /></div>
+          <div class="body"><p class="tag">Own product · Real estate</p>
+          <h4>Keyhold: property management platform</h4>
+          <p>Properties, leases, rent ledgers, maintenance and reports for several companies in one system, with a documented API behind every screen.</p>
+          <p class="tools">Django · REST API · PostgreSQL · React</p></div>
+        </article>
+        <article class="card shot-card reveal">
+          <div class="thumb"><img src="images/biathlon-live.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Biathlon live timing page with a demo race" onclick="openLightbox(this)" /></div>
+          <div class="body"><p class="tag">Sports tech · Switzerland</p>
+          <h4>Biathlon live timing</h4>
+          <p>Start lists, live splits, shooting results and team rankings in four languages, fed by a Windows uploader that reads the timing software.</p>
+          <p class="tools">Node.js · Socket.IO · Electron</p></div>
+        </article>
+        <article class="card shot-card reveal">
+          <div class="thumb"><img src="images/restaurant-orders.jpg" width="1500" height="938" loading="lazy" decoding="async" alt="Restaurant order screen with test orders" onclick="openLightbox(this)" /></div>
+          <div class="body"><p class="tag">Restaurants · Switzerland</p>
+          <h4>Kitchen order and reservation screen</h4>
+          <p>Online orders and table bookings on one screen: accept, reject or print with a tap. I rebuilt the order cards and connected it to the restaurant's new booking system.</p>
+          <p class="tools">PHP · Joomla · receipt printing</p></div>
+        </article>
+        <article class="card shot-card reveal">
+          <div class="thumb"><img src="images/taskflow-board.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="TaskFlow board with demo tasks" onclick="openLightbox(this)" /></div>
+          <div class="body"><p class="tag">Team tools</p>
+          <h4>TaskFlow: client task board and chat</h4>
+          <p>A shared board and live chat for a developer and a client. Any chat message becomes a task in one click, with AI filling in the details.</p>
+          <p class="tools">FastAPI · WebSocket · SQLite · Claude</p></div>
+        </article>
+      </div>
+
+      <div class="group-head reveal"><h3>Live systems and business automation</h3><p>Tools that keep daily work moving.</p></div>
+      <div class="more-grid">
+        <article class="card reveal">
+          <p class="tag">Sports tech · Switzerland</p>
+          <h4>Live results for equestrian events</h4>
+          <p>A live clock, rankings and start lists sent from the arena's timing hardware to spectators' phones, with jump-off, cross-country and dressage scoring.</p>
+          <p class="tools">Node.js · Socket.IO · MySQL · C++</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Sports tech · Switzerland</p>
+          <h4>Dressage judging by phone</h4>
+          <p>Judges score on their own phones and results go live. I extended the client's app and moved it from a hosted cloud to his own server.</p>
+          <p class="tools">Supabase · PostgreSQL · nginx</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">CRM automation · Canada</p>
+          <h4>Text outreach inside Zoho CRM</h4>
+          <p>Sends personal texts to new leads during business hours, respects opt-outs, locks each record against double sends and writes the result back.</p>
+          <p class="tools">Zoho Deluge · SMS API</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Finance automation · Canada</p>
+          <h4>Unpaid invoice follow-up</h4>
+          <p>Reads unpaid invoices from QuickBooks Online, builds a colour-coded aging report and texts reminders from day 7 to day 15 overdue.</p>
+          <p class="tools">QuickBooks API · OAuth2 · Excel</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Email analysis · Canada</p>
+          <h4>Inbox audit for a busy realtor</h4>
+          <p>A read-only check of 18,000+ emails that finds unanswered leads, measures reply times and lists the contacts that belong in the CRM.</p>
+          <p class="tools">Gmail API · Python · SQLite</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Back office</p>
+          <h4>PDF invoice generator</h4>
+          <p>Turns a short settings file into a clean PDF invoice with advances and tax, numbered and filed by year without overwriting old ones.</p>
+          <p class="tools">Python · fpdf2</p>
+        </article>
+      </div>
+
+      <div class="group-head reveal"><h3>Lead generation and data</h3><p>From raw sources to a list you can use.</p></div>
+      <div class="more-grid">
+        <article class="card reveal">
+          <p class="tag">Lead generation · UK</p>
+          <h4>Trades lead finder with website audit</h4>
+          <p>Finds local trade businesses, runs a 33-point check on each website and scores every lead from 0 to 100, so sales calls the best ones first.</p>
+          <p class="tools">Playwright · Python · Streamlit</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Lead generation · UK</p>
+          <h4>Community enquiry alerts</h4>
+          <p>Reads posts in community groups, uses AI to spot people asking for the client's service and sends a Telegram alert. A person always writes the reply.</p>
+          <p class="tools">Playwright · AI classification · Telegram</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Large-scale extraction</p>
+          <h4>Professional directory: 557k+ profiles</h4>
+          <p>A crawler that picks up where it stopped, run on a cloud server to collect more than half a million profiles into clean, deduplicated files.</p>
+          <p class="tools">Async Python · VPS · CSV</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Document extraction</p>
+          <h4>PDF reports to CRM-ready lists</h4>
+          <p>Reads long PDF reports row by row, joins them on ID, removes duplicates and exports a ranked file ready to import into the CRM.</p>
+          <p class="tools">Python · pandas · dashboard</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">Local data</p>
+          <h4>Google Maps and Yelp data</h4>
+          <p>Business contact details, reviews and locations collected at scale for local marketing and targeting.</p>
+          <p class="tools">Playwright · structured exports</p>
+        </article>
+        <article class="card reveal">
+          <p class="tag">B2B data</p>
+          <h4>Email lists for outreach</h4>
+          <p>Contact data sourced and verified before delivery, so a campaign can start on day one.</p>
+          <p class="tools">Sales Navigator · Apollo · verification</p>
+        </article>
+      </div>
+
     </div>
   </section>
 
@@ -660,37 +753,6 @@
     </div>
   </section>
 
-  <!-- ===== Data samples ===== -->
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Sample deliveries</p>
-        <h2>Recent data work</h2>
-        <p>A few snapshots from past lead-list and data-extraction projects — tap to enlarge.</p>
-      </div>
-      <div class="gallery reveal">
-        <div class="shot">
-          <div class="frame">
-            <img src="images/Acounts_USA_Emails.png" width="1044" height="677" loading="lazy" decoding="async" alt="USA accountants email dataset delivery" onclick="openLightbox(this)" />
-          </div>
-          <p>USA accountants — verified email dataset</p>
-        </div>
-        <div class="shot">
-          <div class="frame">
-            <img src="images/Email_List_Building.png" width="1201" height="630" loading="lazy" decoding="async" alt="B2B email list building sample" onclick="openLightbox(this)" />
-          </div>
-          <p>B2B campaign email-list build</p>
-        </div>
-        <div class="shot">
-          <div class="frame">
-            <img src="images/acountant_emails_2.png" width="1566" height="630" loading="lazy" decoding="async" alt="Verified accountant emails project sample" onclick="openLightbox(this)" />
-          </div>
-          <p>Verified accountant contacts project</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===== Stack ===== -->
   <section id="stack" class="block">
     <div class="wrap">
@@ -699,9 +761,9 @@
         <h2>Tools I work with daily</h2>
       </div>
       <div class="stack reveal">
-        <div class="stack-row"><span class="group">Language</span><span class="items">Python 3.11+, type-hinted, tested</span></div>
+        <div class="stack-row"><span class="group">Language</span><span class="items">Python, JavaScript / Node.js, PHP, SQL</span></div>
         <div class="stack-row"><span class="group">Scraping</span><span class="items">Playwright, httpx + selectolax, BeautifulSoup, Scrapy</span></div>
-        <div class="stack-row"><span class="group">Backend</span><span class="items">Django, FastAPI, Flask, PostgreSQL, SQLite, REST APIs</span></div>
+        <div class="stack-row"><span class="group">Backend</span><span class="items">Django, FastAPI, Node.js, Socket.IO, PostgreSQL, MySQL, SQLite</span></div>
         <div class="stack-row"><span class="group">Data</span><span class="items">pandas, ETL, dedup &amp; normalization</span></div>
         <div class="stack-row"><span class="group">Integrations</span><span class="items">Zoho CRM, Stripe payments, VoIP / SMS APIs, Gmail</span></div>
         <div class="stack-row"><span class="group">AI</span><span class="items">Anthropic, OpenAI, offline heuristics</span></div>
